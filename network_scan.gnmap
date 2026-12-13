@@ -1,0 +1,10 @@
+# Nmap 7.993 scan initiated Thu Dec 10 19:28:12 2026 as: nmap -sS -oA network_scan 192.168.1.0/24
+Host: 192.168.1.1 (Unit)	Status: Up
+Host: 192.168.1.1 (Unit)	Ports: 443/open/tcp//https///, 631/closed/tcp//ipp///, 4443/open/tcp//pharos///, 8099/closed/tcp/////	Ignored State: filtered (996)
+Host: 192.168.1.10 ()	Status: Up
+Host: 192.168.1.10 ()	Ports: 	Ignored State: closed (1000)
+Host: 192.168.1.11 ()	Status: Up
+Host: 192.168.1.11 ()	Ports: 80/open/tcp//http///, 5432/open/tcp//postgresql///	Ignored State: filtered (998)
+Host: 192.168.1.12 ()	Status: Up
+Host: 192.168.1.12 ()	Ports: 135/open/tcp//msrpc///, 139/open/tcp//netbios-ssn///, 445/open/tcp//microsoft-ds///, 7070/open/tcp//realserver///	Ignored State: closed (996)
+# Nmap done at Thu Dec 10 19:28:55 2026 -- 256 IP addresses (4 hosts up) scanned in 43.39 seconds

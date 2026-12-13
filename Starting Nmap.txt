@@ -1,0 +1,70 @@
+nmap -sS 192.168.56.1/24 -oN scan_results.txt
+
+
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-10 18:27 +0530
+Nmap scan report for 192.168.56.1
+Host is up (0.00047s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+7070/tcp open  realserver
+
+Nmap done: 1 IP address (1 host up) scanned in 1.00 seconds
+
+After identifying open ports, understand what services normally use them.
+Port	Service	Purpose
+21	FTP	File transfer
+22	SSH	Secure remote login
+23	Telnet	Remote login
+25	SMTP	Sending emails
+53	DNS	Domain name resolution
+80	HTTP	Web communication
+110	POP3	Receiving emails
+135	MSRPC	Windows remote procedure calls
+139	NetBIOS	Windows network communication
+443	HTTPS	Secure web communication
+445	SMB	File and printer sharing
+3306	MySQL	Database communication
+3389	RDP	Remote desktop access
+
+
+Identify potential security risks from open ports
+Study the open ports and identify possible security problems.
+Port	Potential security risk
+21 (FTP)	Unencrypted login credentials
+22 (SSH)	Weak passwords or outdated software
+23 (Telnet)	Unencrypted communication
+80 (HTTP)	Unencrypted web traffic
+135 (MSRPC)	Unnecessary remote services
+445 (SMB)	Unauthorized file sharing or outdated SMB vulnerabilities
+3306 (MySQL)	Unauthorized database access
+3389 (RDP)	Unauthorized remote login attempt
+
+
+How to identify risks:
+1. Check which ports are open.
+2. Identify the associated services.
+3. Research whether the services are necessary.
+4. Check whether the software is updated.
+5. Look for weak authentication or unnecessary exposure.
+6. Recommend suitable security measures.
+
+
+How to identify risks:
+1. Check which ports are open.
+2. Identify the associated services.
+3. Research whether the services are necessary.
+4. Check whether the software is updated.
+5. Look for weak authentication or unnecessary exposure.
+6. Recommend suitable security measures.
+Example security recommendations:
+- Disable unnecessary services.
+- Use strong passwords.
+- Enable firewalls.
+- Update operating systems and applications.
+- Restrict remote access.
+- Use encrypted communication protocols.
+- Allow access only from trusted devices.
+An open port does not automatically mean a device is vulnerable. Further verification is required.
